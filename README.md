@@ -21,9 +21,13 @@ Tmanda804@gmail.com
 
 </div>
 
-![](https://github-readme-stats.shion.dev/api?username=Manda804&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Manda804&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Manda804&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## 🐍 CONTRIBUTION SNAKE
+
+<div align="center">
+
+![GitHub Contribution Snake](https://raw.githubusercontent.com/Manda804/Manda804/output/github-contribution-grid-snake.svg)
+
+</div>
 
 ---
 ## 📈 CONTRIBUTION GRAPH
