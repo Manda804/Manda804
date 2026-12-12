@@ -1,3 +1,13 @@
+## 💻 ENGINEERING TERMINAL
+
+<div align="center">
+
+<img src="assets/terminal.svg" width="100%" alt="Thomas Manda Developer Terminal"/>
+
+</div>
+
+
+
 # 💫 About Me:
 i'm currently working on a visual Tutor <br>i'm  a student computer Engineer at the copperbelt university in Zambia<br>i love collaborations <br>i suck at designing but i am good at programming logic  
 
