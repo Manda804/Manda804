@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470">
+  <rect width="900" height="470" rx="14" fill="#080d0a"/>
+  <rect x="1" y="1" width="898" height="468" rx="14" fill="none" stroke="#1c7044"/>
+
+  <rect width="900" height="42" rx="14" fill="#14251b"/>
+  <circle cx="23" cy="21" r="6" fill="#ff5f57"/>
+  <circle cx="44" cy="21" r="6" fill="#febc2e"/>
+  <circle cx="65" cy="21" r="6" fill="#28c840"/>
+  <text x="450" y="27" fill="#83b99a" font-family="monospace" font-size="14" text-anchor="middle">manda804 — engineering terminal</text>
+
+  <g font-family="monospace" font-size="17" fill="#55ed91">
+    <text x="28" y="85">root@manda804:~$ whoami</text>
+    <text x="28" y="121" font-size="27" font-weight="bold">THOMAS MANDA</text>
+    <text x="28" y="150" fill="#63caff">Computer Engineer | Software Developer</text>
+
+    <defs>
+      <clipPath id="line1"><rect x="0" y="0" width="0" height="25">
+        <animate attributeName="width" from="0" to="850" dur="1.5s" begin="1s" fill="freeze"/>
+      </rect></clipPath>
+      <clipPath id="line2"><rect x="0" y="0" width="0" height="25">
+        <animate attributeName="width" from="0" to="850" dur="2s" begin="3s" fill="freeze"/>
+      </rect></clipPath>
+      <clipPath id="line3"><rect x="0" y="0" width="0" height="25">
+        <animate attributeName="width" from="0" to="850" dur="1.5s" begin="5s" fill="freeze"/>
+      </rect></clipPath>
+      <clipPath id="line4"><rect x="0" y="0" width="0" height="25">
+        <animate attributeName="width" from="0" to="850" dur="2s" begin="7s" fill="freeze"/>
+      </rect></clipPath>
+    </defs>
+
+    <text x="28" y="200" fill="#63caff">root@manda804:~$ cat about.txt</text>
+    <g clip-path="url(#line1)">
+      <text x="28" y="235">Building software and exploring emerging technologies.</text>
+    </g>
+    <g clip-path="url(#line2)">
+      <text x="28" y="270">Interested in AI, embedded systems, robotics and IoT.</text>
+    </g>
+    <g clip-path="url(#line3)">
+      <text x="28" y="305">root@manda804:~$ ls ./projects/</text>
+    </g>
+    <g clip-path="url(#line4)">
+      <text x="28" y="340">SDMES | ZiT StudyHub | Exam AI | Visual Tutor</text>
+    </g>
+
+    <text x="28" y="390" fill="#63caff">root@manda804:~$ echo "MISSION"</text>
+    <text x="28" y="425" font-weight="bold">BUILD. INNOVATE. EXPERIMENT. REPEAT.</text>
+
+    <rect x="28" y="443" width="10" height="19" fill="#55ed91">
+      <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
